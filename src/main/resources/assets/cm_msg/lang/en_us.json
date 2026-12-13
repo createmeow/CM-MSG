@@ -1,0 +1,36 @@
+{
+  "item.cm_msg.communicator": "Portable Communicator",
+
+  "cm_msg.tooltip.usage": "Keep in inventory to communicate, right-click to set frequencies",
+  "cm_msg.tooltip.encryption": "Special encrypted communication device",
+  "cm_msg.tooltip.frequency": "Frequency: %s Hz",
+  "cm_msg.tooltip.subfrequency": "Sub frequencies: %s",
+
+  "cm_msg.screen.frequency.title": "Communicator Frequency Settings",
+  "cm_msg.screen.frequency.main": "Main Frequency",
+  "cm_msg.screen.frequency.sub": "Sub Frequency %s",
+  "cm_msg.screen.frequency.hint": "Leave empty to disable",
+  "cm_msg.screen.save": "Save",
+  "cm_msg.screen.cancel": "Cancel",
+  "cm_msg.screen.error.empty": "Main frequency cannot be empty",
+  "cm_msg.screen.error.range": "Frequency must be between %s and %s",
+
+  "cm_msg.panel.hint": "empty",
+  "cm_msg.panel.row.nearby": "Nearby",
+  "cm_msg.panel.row.main": "Main Frequency",
+  "cm_msg.panel.row.sub": "Sub Frequency %s",
+  "cm_msg.panel.tooltip.nearby1": "Send message to players within %s blocks (sender hidden)",
+  "cm_msg.panel.tooltip.nearby2": "No communicator required",
+  "cm_msg.panel.tooltip.freq1": "When checked, the message is broadcast on this frequency",
+  "cm_msg.panel.tooltip.freq2": "Only players with a communicator tuned to this frequency can receive it",
+  "cm_msg.panel.tooltip.no_comm": "A communicator is required!",
+
+  "cm_msg.private.need_communicator": "You need a communicator to send private messages",
+  "cm_msg.private.no_frequency": "The recipient is not on your frequency; message not sent",
+
+  "cm_msg.configuration.title": "createmeow's Msg Configs",
+  "cm_msg.configuration.section.cm_msg.common.toml": "createmeow's Msg Configs",
+  "cm_msg.configuration.section.cm_msg.common.toml.title": "createmeow's Msg Configs",
+  "cm_msg.configuration.customModelData": "Custom Model Data",
+  "cm_msg.configuration.nearbyMessageRange": "Nearby Message Range (blocks)"
+}

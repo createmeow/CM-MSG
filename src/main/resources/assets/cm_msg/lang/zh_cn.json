@@ -1,0 +1,36 @@
+{
+  "item.cm_msg.communicator": "便携式通讯器",
+
+  "cm_msg.tooltip.usage": "放入背包即可通讯，手持右键设置频率",
+  "cm_msg.tooltip.encryption": "特殊加密通讯设备",
+  "cm_msg.tooltip.frequency": "频率: %s Hz",
+  "cm_msg.tooltip.subfrequency": "副频率: %s",
+
+  "cm_msg.screen.frequency.title": "通讯器频率设置",
+  "cm_msg.screen.frequency.main": "主频率",
+  "cm_msg.screen.frequency.sub": "副频率%s",
+  "cm_msg.screen.frequency.hint": "留空不使用",
+  "cm_msg.screen.save": "保存",
+  "cm_msg.screen.cancel": "取消",
+  "cm_msg.screen.error.empty": "主频率不能为空",
+  "cm_msg.screen.error.range": "频率需在 %s ~ %s 之间",
+
+  "cm_msg.panel.hint": "留空",
+  "cm_msg.panel.row.nearby": "附近",
+  "cm_msg.panel.row.main": "主频率",
+  "cm_msg.panel.row.sub": "副频率%s",
+  "cm_msg.panel.tooltip.nearby1": "向周围 %s 格内的玩家发送消息（不显示发送者）",
+  "cm_msg.panel.tooltip.nearby2": "无需通讯器",
+  "cm_msg.panel.tooltip.freq1": "勾选后消息将通过该频率广播",
+  "cm_msg.panel.tooltip.freq2": "调至此频率的通讯器持有者可以收到",
+  "cm_msg.panel.tooltip.no_comm": "需要有通讯器才能使用！",
+
+  "cm_msg.private.need_communicator": "需要持有通讯器才能发送私信",
+  "cm_msg.private.no_frequency": "对方不在你的频段内，无法发送私信",
+
+  "cm_msg.configuration.title": "createmeow 通讯模组配置",
+  "cm_msg.configuration.section.cm_msg.common.toml": "createmeow 通讯模组配置",
+  "cm_msg.configuration.section.cm_msg.common.toml.title": "createmeow 通讯模组配置",
+  "cm_msg.configuration.customModelData": "自定义模型数据",
+  "cm_msg.configuration.nearbyMessageRange": "附近消息范围（格）"
+}
